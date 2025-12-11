@@ -5,7 +5,7 @@ import Navbar from './components/Navbar.vue'
 <template>
   <div class="app">
     <!-- 导航栏 -->
-    <Navbar />
+    <!-- <Navbar /> -->
     <!-- 路由视图 -->
     <router-view></router-view>
   </div>
